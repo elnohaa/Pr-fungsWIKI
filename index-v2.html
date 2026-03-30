@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrüfungsWIKI</title>
+    <link rel="stylesheet" href="css/style-v2.css">
+</head>
+<body>
+    <header>
+        <div class="header-left">
+            <h1 class="logo">Prüfungs<span>WIKI</span></h1>
+            <p class="subtitle">Lernplattform für Industriekaufleute</p>
+        </div>
+        <div class="header-right">
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Thema suchen..." onkeyup="filterContent()">
+                <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20">
+                    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+                    <line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Willkommen im PrüfungsWIKI</h2>
+            <p>Wählen Sie einen Fachbereich, um Materialien zur Prüfungsvorbereitung bereitzustellen und einzusehen.</p>
+        </section>
+
+        <section class="categories">
+            <a href="pages/gp-v2.html" class="category-card" data-name="GP Geschäftsprozesse">
+                <div class="card-icon">GP</div>
+                <h3>Geschäftsprozesse</h3>
+                <p>Beschaffung, Produktion, Absatz, Personalwirtschaft und weitere betriebliche Prozesse.</p>
+            </a>
+
+            <a href="pages/stk-v2.html" class="category-card" data-name="STK Steuerung und Kontrolle">
+                <div class="card-icon">STK</div>
+                <h3>Steuerung & Kontrolle</h3>
+                <p>Kosten- und Leistungsrechnung, Controlling, Buchführung und Jahresabschluss.</p>
+            </a>
+
+            <a href="pages/wus-v2.html" class="category-card" data-name="WUS Wirtschafts- und Sozialkunde">
+                <div class="card-icon">WUS</div>
+                <h3>Wirtschafts- & Sozialkunde</h3>
+                <p>Rechtliche Rahmenbedingungen, Arbeitsrecht, Wirtschaftspolitik und Sozialversicherung.</p>
+            </a>
+        </section>
+
+        <section class="stats-bar">
+            <div class="stat-item">
+                <div class="stat-number">3</div>
+                <div class="stat-label">Fachbereiche</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">0</div>
+                <div class="stat-label">Materialien</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">IHK</div>
+                <div class="stat-label">Prüfungsstandard</div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 PrüfungsWIKI &mdash; Prüfungsvorbereitung für Industriekaufleute</p>
+    </footer>
+
+    <script>
+        function filterContent() {
+            const query = document.getElementById('searchInput').value.toLowerCase();
+            const cards = document.querySelectorAll('.category-card');
+            cards.forEach(card => {
+                const text = card.getAttribute('data-name').toLowerCase() + ' ' + card.textContent.toLowerCase();
+                card.style.display = text.includes(query) ? '' : 'none';
+            });
+        }
+    </script>
+</body>
+</html>

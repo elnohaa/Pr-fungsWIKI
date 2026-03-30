@@ -1,0 +1,39 @@
+{
+  "gp": {
+    "gesamt": {
+      "name": "PDF Themengebiete gesamt",
+      "description": "",
+      "files": []
+    },
+    "themen": []
+  },
+  "stk": {
+    "gesamt": {
+      "name": "PDF Themengebiete gesamt",
+      "description": "",
+      "files": []
+    },
+    "themen": []
+  },
+  "wus": {
+    "gesamt": {
+      "name": "PDF Themengebiete gesamt",
+      "description": "",
+      "files": [
+        {
+          "name": "WuS_Aufgabensammlung_mit_Grafiken.pdf",
+          "path": "/uploads/wus/1774807785425-WuS_Aufgabensammlung_mit_Grafiken.pdf",
+          "uploadedAt": "2026-03-29T18:09:45.577Z"
+        }
+      ]
+    },
+    "themen": [
+      {
+        "id": "thema-1774807816706",
+        "name": "Wirtschaftspolitik",
+        "description": "",
+        "files": []
+      }
+    ]
+  }
+}
